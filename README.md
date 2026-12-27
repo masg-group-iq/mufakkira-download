@@ -2,4 +2,4 @@
 
 [تحميل التطبيق](https://masg-group-iq.github.io/mufakkira-download/)
 
-أندرويد 10 أو أحدث.
+أندرويد 9 أو أحدث.
